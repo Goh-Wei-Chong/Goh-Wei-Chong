@@ -1,5 +1,5 @@
 ## Goh Wei Chong
-I’m Goh Wei Chong, a recent graduate from Ngee Ann Polytechnic with a Diploma in Information Technology. I enjoy trying out new features to create websites and using data analysis with jupyter notebook. I’m interested in AI, Algorithms and Data Analytics
+I’m Goh Wei Chong, a current student in National University of Singapore, majoring in Computer science and with a Diploma in Information Technology. I enjoy trying out new features to create websites and using data analysis with jupyter notebook. I’m interested in AI, Algorithms and Data Analytics
 
 ### Skills and Experience
 - 🎉Python, C#, C++, Linux
