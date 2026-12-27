@@ -1,6 +1,14 @@
 ## Goh Wei Chong
 I’m Goh Wei Chong, a current student in National University of Singapore, majoring in Computer science and with a Diploma in Information Technology. I enjoy trying out new features to create websites and using data analysis with jupyter notebook. I’m interested in AI, Algorithms and Data Analytics
 
+### [Receipt Review](https://goh-wei-chong.github.io/portfolio/#receipt-review) · PaddleOCR + Gemini
+
+I built a receipt reader that lets users check and redact OCR text before sending it to Gemini. My Python rules missed three totals that were already in the text. Gemini found all three.
+
+On eight real SROIE receipts, **PaddleOCR + Gemini** and **Gemini reading images** each matched the merchant, date and total on **7/8** receipts. The rules matched **4/8**. Sending OCR text used **61.4% fewer prompt tokens** than sending images.
+
+[Read the comparison](https://github.com/Goh-Wei-Chong/receipt-review-demo#paddleocr-and-gemini-comparison) · [Try the browser demo (OCR only)](https://goh-wei-chong.github.io/receipt-review-demo/)
+
 ### Skills and Experience
 - 🎉Python, C#, C++, Linux
 - 📁SQL and Cloud Database(NoSQL)
